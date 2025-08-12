@@ -1,0 +1,57 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+body{
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+.qr-container {
+    background-color: aliceblue;
+    width: 500px;
+    padding: 2rem;
+
+
+}
+h2{
+    text-align: center;
+    margin-bottom: 10px;
+}
+#input-link{
+    display: block;
+    margin-bottom: 10px;
+    width: 100%;
+    padding: 6px;
+    font-size: 0.9rem;
+    outline: none;
+    border: 1px solid grey;
+    margin-bottom: 20px;
+    
+}
+#gen-BTN{
+    width: 100%;
+    cursor: pointer;
+    padding: 0.5rem;
+    border: none;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background-color: rgba(147, 240, 54, 0.668);
+}
+#qr-img{
+    display: block;
+    margin: 0 auto;
+}
+.download-btn{
+    background-color: rgb(0, 255, 132);
+    cursor: pointer;
+    border: none;
+    padding: 0.5rem;
+    border-radius: 20px;
+}
