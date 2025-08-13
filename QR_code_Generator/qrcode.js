@@ -26,6 +26,7 @@ genBTN.addEventListener("click", () => {
       }
     }
     
+
   
     qrinput.value = "";
   });

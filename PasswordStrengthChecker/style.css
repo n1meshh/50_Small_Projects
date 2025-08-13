@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: antiquewhite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+
+}
+input{
+    padding: 1rem;
+    font-size: 1.2rem;
+    width: 400px;
+    background: aliceblue;
+    border-color: 1px solid black;
+    border-radius: 20px;
+outline: none;
+}
